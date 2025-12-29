@@ -1,0 +1,1013 @@
+{
+    "manifest_version": "1.0.23",
+    "title": "Auhom - Automated Home Solutions Elementor Template Kit",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/demo8.eightheme.com",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "MetForm - Subscribe Form",
+            "screenshot": "screenshots\/metform-subscribe-form.jpg",
+            "source": "templates\/metform-subscribe-form.json",
+            "preview_url": "https:\/\/demo8.eightheme.com\/auhom\/template-kit\/metform-subscribe-form\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "MetForm - Submit Question",
+            "screenshot": "screenshots\/metform-submit-question.jpg",
+            "source": "templates\/metform-submit-question.json",
+            "preview_url": "https:\/\/demo8.eightheme.com\/auhom\/template-kit\/metform-submit-question\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "MetForm - Project Form",
+            "screenshot": "screenshots\/metform-project-form.jpg",
+            "source": "templates\/metform-project-form.json",
+            "preview_url": "https:\/\/demo8.eightheme.com\/auhom\/template-kit\/metform-project-form\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "MetForm - Contact",
+            "screenshot": "screenshots\/metform-contact.jpg",
+            "source": "templates\/metform-contact.json",
+            "preview_url": "https:\/\/demo8.eightheme.com\/auhom\/template-kit\/metform-contact\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Block - Footer",
+            "screenshot": "screenshots\/block-footer.jpg",
+            "source": "templates\/block-footer.json",
+            "preview_url": "https:\/\/demo8.eightheme.com\/auhom\/template-kit\/block-footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Block - Header",
+            "screenshot": "screenshots\/block-header.jpg",
+            "source": "templates\/block-header.json",
+            "preview_url": "https:\/\/demo8.eightheme.com\/auhom\/template-kit\/block-header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Single Blog",
+            "screenshot": "screenshots\/single-blog.jpg",
+            "source": "templates\/single-blog.json",
+            "preview_url": "https:\/\/demo8.eightheme.com\/auhom\/template-kit\/single-blog\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Blog",
+            "screenshot": "screenshots\/blog.jpg",
+            "source": "templates\/blog.json",
+            "preview_url": "https:\/\/demo8.eightheme.com\/auhom\/template-kit\/blog\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "404",
+            "screenshot": "screenshots\/404.jpg",
+            "source": "templates\/404.json",
+            "preview_url": "https:\/\/demo8.eightheme.com\/auhom\/template-kit\/404\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Testimonials",
+            "screenshot": "screenshots\/testimonials.jpg",
+            "source": "templates\/testimonials.json",
+            "preview_url": "https:\/\/demo8.eightheme.com\/auhom\/template-kit\/testimonials\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "FAQs",
+            "screenshot": "screenshots\/faqs.jpg",
+            "source": "templates\/faqs.json",
+            "preview_url": "https:\/\/demo8.eightheme.com\/auhom\/template-kit\/faqs\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact Us",
+            "screenshot": "screenshots\/contact-us.jpg",
+            "source": "templates\/contact-us.json",
+            "preview_url": "https:\/\/demo8.eightheme.com\/auhom\/template-kit\/contact-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Detail Project",
+            "screenshot": "screenshots\/detail-project.jpg",
+            "source": "templates\/detail-project.json",
+            "preview_url": "https:\/\/demo8.eightheme.com\/auhom\/template-kit\/detail-project\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Our Projects",
+            "screenshot": "screenshots\/our-projects.jpg",
+            "source": "templates\/our-projects.json",
+            "preview_url": "https:\/\/demo8.eightheme.com\/auhom\/template-kit\/our-projects\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Our Pricing",
+            "screenshot": "screenshots\/our-pricing.jpg",
+            "source": "templates\/our-pricing.json",
+            "preview_url": "https:\/\/demo8.eightheme.com\/auhom\/template-kit\/our-pricing\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Detail Service",
+            "screenshot": "screenshots\/detail-service.jpg",
+            "source": "templates\/detail-service.json",
+            "preview_url": "https:\/\/demo8.eightheme.com\/auhom\/template-kit\/detail-service\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Our Services",
+            "screenshot": "screenshots\/our-services.jpg",
+            "source": "templates\/our-services.json",
+            "preview_url": "https:\/\/demo8.eightheme.com\/auhom\/template-kit\/our-services\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Our Team",
+            "screenshot": "screenshots\/our-team.jpg",
+            "source": "templates\/our-team.json",
+            "preview_url": "https:\/\/demo8.eightheme.com\/auhom\/template-kit\/our-team\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About Us",
+            "screenshot": "screenshots\/about-us.jpg",
+            "source": "templates\/about-us.json",
+            "preview_url": "https:\/\/demo8.eightheme.com\/auhom\/template-kit\/about-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.jpg",
+            "source": "templates\/home.json",
+            "preview_url": "https:\/\/demo8.eightheme.com\/auhom\/template-kit\/home\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "MetForm",
+            "version": "3.9.1",
+            "file": "metform\/metform.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "ElementsKit Lite",
+            "version": "3.3.2",
+            "file": "elementskit-lite\/elementskit-lite.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Elementor",
+            "version": "3.25.10",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        }
+    ],
+    "images": [
+        {
+            "filename": "futuristic-geometric-shape-composition-backgrounds-2023-11-27-05-32-33-utc-1-1.png",
+            "thumbnail_url": "https:\/\/demo8.eightheme.com\/auhom\/wp-content\/uploads\/sites\/7\/2024\/12\/futuristic-geometric-shape-composition-backgrounds-2023-11-27-05-32-33-utc-1-1-800x534.png",
+            "templates": [
+                {
+                    "source": "templates\/block-footer.json",
+                    "name": "Block - Footer"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                },
+                {
+                    "source": "templates\/faqs.json",
+                    "name": "FAQs"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                },
+                {
+                    "source": "templates\/detail-project.json",
+                    "name": "Detail Project"
+                },
+                {
+                    "source": "templates\/detail-service.json",
+                    "name": "Detail Service"
+                },
+                {
+                    "source": "templates\/our-services.json",
+                    "name": "Our Services"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 142095,
+            "dimensions": [
+                2000,
+                1334
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/futuristic-geometric-shape-composition-backgrounds-PCHMHXW"
+        },
+        {
+            "filename": "Auhom-Dark.png",
+            "thumbnail_url": "https:\/\/demo8.eightheme.com\/auhom\/wp-content\/uploads\/sites\/7\/2024\/12\/Auhom-Dark.png",
+            "templates": [
+                {
+                    "source": "templates\/block-footer.json",
+                    "name": "Block - Footer"
+                },
+                {
+                    "source": "templates\/block-header.json",
+                    "name": "Block - Header"
+                }
+            ],
+            "filesize": 9308,
+            "dimensions": [
+                664,
+                103
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "Auhom-Light.png",
+            "thumbnail_url": "https:\/\/demo8.eightheme.com\/auhom\/wp-content\/uploads\/sites\/7\/2024\/12\/Auhom-Light.png",
+            "templates": [
+                {
+                    "source": "templates\/block-header.json",
+                    "name": "Block - Header"
+                }
+            ],
+            "filesize": 9362,
+            "dimensions": [
+                664,
+                103
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "smart-home-appliance-concept.jpg",
+            "thumbnail_url": "https:\/\/demo8.eightheme.com\/auhom\/wp-content\/uploads\/sites\/7\/2024\/12\/smart-home-appliance-concept-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/single-blog.json",
+                    "name": "Single Blog"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/our-projects.json",
+                    "name": "Our Projects"
+                },
+                {
+                    "source": "templates\/our-services.json",
+                    "name": "Our Services"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 154636,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-4AMPQ5P"
+        },
+        {
+            "filename": "Crumpled-Paper-1.jpg",
+            "thumbnail_url": "https:\/\/demo8.eightheme.com\/auhom\/wp-content\/uploads\/sites\/7\/2024\/12\/Crumpled-Paper-1-800x422.jpg",
+            "templates": [
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                },
+                {
+                    "source": "templates\/faqs.json",
+                    "name": "FAQs"
+                },
+                {
+                    "source": "templates\/detail-project.json",
+                    "name": "Detail Project"
+                },
+                {
+                    "source": "templates\/our-projects.json",
+                    "name": "Our Projects"
+                },
+                {
+                    "source": "templates\/our-pricing.json",
+                    "name": "Our Pricing"
+                },
+                {
+                    "source": "templates\/detail-service.json",
+                    "name": "Detail Service"
+                },
+                {
+                    "source": "templates\/our-services.json",
+                    "name": "Our Services"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 71807,
+            "dimensions": [
+                2048,
+                1080
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/40-paper-textures-ABRV843"
+        },
+        {
+            "filename": "smartphone-with-active-smart-home-application.jpg",
+            "thumbnail_url": "https:\/\/demo8.eightheme.com\/auhom\/wp-content\/uploads\/sites\/7\/2024\/12\/smartphone-with-active-smart-home-application-800x450.jpg",
+            "templates": [
+                {
+                    "source": "templates\/404.json",
+                    "name": "404"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                },
+                {
+                    "source": "templates\/detail-project.json",
+                    "name": "Detail Project"
+                },
+                {
+                    "source": "templates\/our-projects.json",
+                    "name": "Our Projects"
+                },
+                {
+                    "source": "templates\/our-pricing.json",
+                    "name": "Our Pricing"
+                },
+                {
+                    "source": "templates\/detail-service.json",
+                    "name": "Detail Service"
+                },
+                {
+                    "source": "templates\/our-services.json",
+                    "name": "Our Services"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 109246,
+            "dimensions": [
+                2000,
+                1124
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-DJZRDWH"
+        },
+        {
+            "filename": "smart-home-heating-control-concept.jpg",
+            "thumbnail_url": "https:\/\/demo8.eightheme.com\/auhom\/wp-content\/uploads\/sites\/7\/2024\/12\/smart-home-heating-control-concept-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                },
+                {
+                    "source": "templates\/faqs.json",
+                    "name": "FAQs"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 95438,
+            "dimensions": [
+                2000,
+                1334
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-HWQTSQ4"
+        },
+        {
+            "filename": "smart-home-technology-wall-system-or-man-with-digital-dashboard-screen-for-room-lighting-safety-s.jpg",
+            "thumbnail_url": "https:\/\/demo8.eightheme.com\/auhom\/wp-content\/uploads\/sites\/7\/2024\/12\/smart-home-technology-wall-system-or-man-with-digital-dashboard-screen-for-room-lighting-safety-s-800x576.jpg",
+            "templates": [
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                },
+                {
+                    "source": "templates\/detail-project.json",
+                    "name": "Detail Project"
+                },
+                {
+                    "source": "templates\/our-projects.json",
+                    "name": "Our Projects"
+                },
+                {
+                    "source": "templates\/our-pricing.json",
+                    "name": "Our Pricing"
+                },
+                {
+                    "source": "templates\/detail-service.json",
+                    "name": "Detail Service"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 130240,
+            "dimensions": [
+                2000,
+                1440
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-4BLGQ6B"
+        },
+        {
+            "filename": "gray-haired-mature-woman-smart-home-home-control-on-tablet-use-smart-home-app.jpg",
+            "thumbnail_url": "https:\/\/demo8.eightheme.com\/auhom\/wp-content\/uploads\/sites\/7\/2024\/12\/gray-haired-mature-woman-smart-home-home-control-on-tablet-use-smart-home-app-800x551.jpg",
+            "templates": [
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                },
+                {
+                    "source": "templates\/faqs.json",
+                    "name": "FAQs"
+                },
+                {
+                    "source": "templates\/our-projects.json",
+                    "name": "Our Projects"
+                },
+                {
+                    "source": "templates\/our-pricing.json",
+                    "name": "Our Pricing"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 211706,
+            "dimensions": [
+                2000,
+                1377
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-AYJSP2X"
+        },
+        {
+            "filename": "robot-vacuum-cleaner-girl-and-cat-in-living-room-interior-smart-home-concept-.jpg",
+            "thumbnail_url": "https:\/\/demo8.eightheme.com\/auhom\/wp-content\/uploads\/sites\/7\/2024\/12\/robot-vacuum-cleaner-girl-and-cat-in-living-room-interior-smart-home-concept--800x1200.jpg",
+            "templates": [
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                },
+                {
+                    "source": "templates\/our-projects.json",
+                    "name": "Our Projects"
+                },
+                {
+                    "source": "templates\/our-pricing.json",
+                    "name": "Our Pricing"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 112149,
+            "dimensions": [
+                1333,
+                2000
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-GUQC6A5"
+        },
+        {
+            "filename": "woman-using-mobile-phone-app-to-control-the-lighting-at-home-smart-home-concept.jpg",
+            "thumbnail_url": "https:\/\/demo8.eightheme.com\/auhom\/wp-content\/uploads\/sites\/7\/2024\/12\/woman-using-mobile-phone-app-to-control-the-lighting-at-home-smart-home-concept-800x422.jpg",
+            "templates": [
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 95015,
+            "dimensions": [
+                2000,
+                1054
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-A87SBRF"
+        },
+        {
+            "filename": "the-girl-sits-on-the-floor-and-controls-the-robot-vacuum-cleaner-using-a-smartphone-smart-home-.jpg",
+            "thumbnail_url": "https:\/\/demo8.eightheme.com\/auhom\/wp-content\/uploads\/sites\/7\/2024\/12\/the-girl-sits-on-the-floor-and-controls-the-robot-vacuum-cleaner-using-a-smartphone-smart-home--800x596.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faqs.json",
+                    "name": "FAQs"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 232263,
+            "dimensions": [
+                2000,
+                1489
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-EVKX6MA"
+        },
+        {
+            "filename": "smiling-pretty-young-asian-lady-in-casual-use-tablet-for-control-smart-home-enjoy-study-and-work.jpg",
+            "thumbnail_url": "https:\/\/demo8.eightheme.com\/auhom\/wp-content\/uploads\/sites\/7\/2024\/12\/smiling-pretty-young-asian-lady-in-casual-use-tablet-for-control-smart-home-enjoy-study-and-work-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                },
+                {
+                    "source": "templates\/detail-project.json",
+                    "name": "Detail Project"
+                },
+                {
+                    "source": "templates\/our-services.json",
+                    "name": "Our Services"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 135665,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-JGHBA2G"
+        },
+        {
+            "filename": "modern-technology-for-the-smart-home-man-using-the-control-panel-of-his-smart-home-.jpg",
+            "thumbnail_url": "https:\/\/demo8.eightheme.com\/auhom\/wp-content\/uploads\/sites\/7\/2024\/12\/modern-technology-for-the-smart-home-man-using-the-control-panel-of-his-smart-home--800x432.jpg",
+            "templates": [
+                {
+                    "source": "templates\/detail-project.json",
+                    "name": "Detail Project"
+                },
+                {
+                    "source": "templates\/our-projects.json",
+                    "name": "Our Projects"
+                },
+                {
+                    "source": "templates\/detail-service.json",
+                    "name": "Detail Service"
+                },
+                {
+                    "source": "templates\/our-services.json",
+                    "name": "Our Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 112442,
+            "dimensions": [
+                2000,
+                1080
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-83S5VDT"
+        },
+        {
+            "filename": "man-using-tablet-panel-application-for-control-smart-home-living-wireless-device-controller-for.jpg",
+            "thumbnail_url": "https:\/\/demo8.eightheme.com\/auhom\/wp-content\/uploads\/sites\/7\/2024\/12\/man-using-tablet-panel-application-for-control-smart-home-living-wireless-device-controller-for-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/detail-project.json",
+                    "name": "Detail Project"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 198358,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-YBY5DVY"
+        },
+        {
+            "filename": "pretty-blonde-woman-using-smart-home-control-panel-.jpg",
+            "thumbnail_url": "https:\/\/demo8.eightheme.com\/auhom\/wp-content\/uploads\/sites\/7\/2024\/12\/pretty-blonde-woman-using-smart-home-control-panel--800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/detail-project.json",
+                    "name": "Detail Project"
+                },
+                {
+                    "source": "templates\/our-projects.json",
+                    "name": "Our Projects"
+                },
+                {
+                    "source": "templates\/detail-service.json",
+                    "name": "Detail Service"
+                },
+                {
+                    "source": "templates\/our-services.json",
+                    "name": "Our Services"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 154872,
+            "dimensions": [
+                2000,
+                1333
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-T3JNVUU"
+        },
+        {
+            "filename": "Frame-4-1-1.png",
+            "thumbnail_url": "https:\/\/demo8.eightheme.com\/auhom\/wp-content\/uploads\/sites\/7\/2024\/12\/Frame-4-1-1.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 1217,
+            "dimensions": [
+                82,
+                40
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "Frame-3-2-1.png",
+            "thumbnail_url": "https:\/\/demo8.eightheme.com\/auhom\/wp-content\/uploads\/sites\/7\/2024\/12\/Frame-3-2-1.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 1695,
+            "dimensions": [
+                169,
+                40
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "Frame-2-2-1.png",
+            "thumbnail_url": "https:\/\/demo8.eightheme.com\/auhom\/wp-content\/uploads\/sites\/7\/2024\/12\/Frame-2-2-1.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 3453,
+            "dimensions": [
+                174,
+                39
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "Frame-1-2-1.png",
+            "thumbnail_url": "https:\/\/demo8.eightheme.com\/auhom\/wp-content\/uploads\/sites\/7\/2024\/12\/Frame-1-2-1.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 1288,
+            "dimensions": [
+                176,
+                40
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "Frame-7-1.png",
+            "thumbnail_url": "https:\/\/demo8.eightheme.com\/auhom\/wp-content\/uploads\/sites\/7\/2024\/12\/Frame-7-1.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 1284,
+            "dimensions": [
+                100,
+                40
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "knitting-with-robotic-assistance-at-home.jpg",
+            "thumbnail_url": "https:\/\/demo8.eightheme.com\/auhom\/wp-content\/uploads\/sites\/7\/2024\/12\/knitting-with-robotic-assistance-at-home-800x553.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 143825,
+            "dimensions": [
+                2000,
+                1383
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/image-YCY9RDZ"
+        }
+    ]
+}

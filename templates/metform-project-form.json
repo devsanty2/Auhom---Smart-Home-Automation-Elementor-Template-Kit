@@ -1,0 +1,455 @@
+{
+    "version": "0.4",
+    "title": "MetForm &#8211; Project Form",
+    "type": "section",
+    "metadata": {
+        "template_type": "section-other",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "wp_page_template": "elementor_canvas"
+    },
+    "content": [
+        {
+            "id": "6bce05fd",
+            "settings": {
+                "flex_direction": "column",
+                "content_width": "full",
+                "flex_gap": {
+                    "column": "30",
+                    "row": "30",
+                    "isLinked": true,
+                    "unit": "px",
+                    "size": 30
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "__globals__": {
+                    "background_color": "globals\/colors?id=4da9a17"
+                }
+            },
+            "elements": [
+                {
+                    "id": "60217af7",
+                    "settings": {
+                        "mf_input_label": "Select Projects",
+                        "mf_input_name": "projects",
+                        "mf_input_placeholder": "-- Select Projects --",
+                        "mf_input_list": [
+                            {
+                                "mf_input_option_text": "Project One",
+                                "mf_input_option_value": "value-1",
+                                "_id": "cff1afb"
+                            },
+                            {
+                                "mf_input_option_text": "Project Two",
+                                "mf_input_option_value": "value-2",
+                                "_id": "92b816c"
+                            },
+                            {
+                                "mf_input_option_text": "Project Three",
+                                "mf_input_option_value": "value-3",
+                                "_id": "b9c2dbc"
+                            }
+                        ],
+                        "mf_input_validation_warning_message": "This field is required.",
+                        "mf_input_label_typography_typography": "custom",
+                        "mf_input_label_typography_font_family": "Rubik",
+                        "mf_input_label_typography_font_size": {
+                            "unit": "px",
+                            "size": 15,
+                            "sizes": []
+                        },
+                        "mf_input_label_typography_font_weight": "600",
+                        "mf_input_label_typography_line_height": {
+                            "unit": "em",
+                            "size": 1.5,
+                            "sizes": []
+                        },
+                        "mf_input_label_margin": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "10",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "mf_input_padding": {
+                            "unit": "px",
+                            "top": "5",
+                            "right": "27",
+                            "bottom": "5",
+                            "left": "27",
+                            "isLinked": false
+                        },
+                        "mf_input_background_background": "classic",
+                        "mf_input_border_border": "solid",
+                        "mf_input_border_hover_border": "solid",
+                        "mf_input_border_focus_border": "solid",
+                        "mf_input_border_radius": {
+                            "unit": "px",
+                            "size": 30,
+                            "sizes": []
+                        },
+                        "_element_width": "inherit",
+                        "__globals__": {
+                            "mf_input_label_color": "globals\/colors?id=9c082af",
+                            "mf_input_label_typography_typography": "globals\/typography?id=94bac04",
+                            "mf_input_background_color": "globals\/colors?id=0962333",
+                            "mf_input_color": "globals\/colors?id=fdf12ae",
+                            "mf_input_color_hover": "globals\/colors?id=fdf12ae",
+                            "mf_input_color_focus": "globals\/colors?id=fdf12ae",
+                            "mf_input_border_color": "globals\/colors?id=50b2a21",
+                            "mf_input_border_hover_color": "globals\/colors?id=secondary",
+                            "mf_input_border_focus_color": "globals\/colors?id=secondary",
+                            "mf_input_placeholder_color": "globals\/colors?id=fdf12ae"
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "mf-select",
+                    "elType": "widget"
+                },
+                {
+                    "id": "72996844",
+                    "settings": {
+                        "mf_input_label": "Your Name",
+                        "mf_input_name": "name",
+                        "mf_input_placeholder": "Full Name",
+                        "mf_input_validation_warning_message": "This field is required.",
+                        "mf_input_label_typography_typography": "custom",
+                        "mf_input_label_typography_font_family": "Rubik",
+                        "mf_input_label_typography_font_size": {
+                            "unit": "px",
+                            "size": 15,
+                            "sizes": []
+                        },
+                        "mf_input_label_typography_font_weight": "600",
+                        "mf_input_label_typography_line_height": {
+                            "unit": "em",
+                            "size": 1.5,
+                            "sizes": []
+                        },
+                        "mf_input_label_margin": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "10",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "mf_input_padding": {
+                            "unit": "px",
+                            "top": "15",
+                            "right": "27",
+                            "bottom": "15",
+                            "left": "27",
+                            "isLinked": false
+                        },
+                        "mf_input_background_background": "classic",
+                        "mf_input_border_border": "solid",
+                        "mf_input_border_hover_border": "solid",
+                        "mf_input_border_focus_border": "solid",
+                        "mf_input_border_radius": {
+                            "unit": "px",
+                            "size": 30,
+                            "sizes": []
+                        },
+                        "_element_width": "inherit",
+                        "__globals__": {
+                            "mf_input_label_color": "globals\/colors?id=9c082af",
+                            "mf_input_label_typography_typography": "globals\/typography?id=94bac04",
+                            "mf_input_background_color": "globals\/colors?id=0962333",
+                            "mf_input_color": "globals\/colors?id=fdf12ae",
+                            "mf_input_color_hover": "globals\/colors?id=fdf12ae",
+                            "mf_input_color_focus": "globals\/colors?id=fdf12ae",
+                            "mf_input_border_color": "globals\/colors?id=50b2a21",
+                            "mf_input_border_hover_color": "globals\/colors?id=secondary",
+                            "mf_input_border_focus_color": "globals\/colors?id=secondary",
+                            "mf_input_placeholder_color": "globals\/colors?id=fdf12ae"
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "mf-text",
+                    "elType": "widget"
+                },
+                {
+                    "id": "17d198fc",
+                    "settings": {
+                        "mf_input_label": "Your Address",
+                        "mf_input_name": "address",
+                        "mf_input_placeholder": "Full Address",
+                        "mf_input_validation_warning_message": "This field is required.",
+                        "mf_input_label_typography_typography": "custom",
+                        "mf_input_label_typography_font_family": "Rubik",
+                        "mf_input_label_typography_font_size": {
+                            "unit": "px",
+                            "size": 15,
+                            "sizes": []
+                        },
+                        "mf_input_label_typography_font_weight": "600",
+                        "mf_input_label_typography_line_height": {
+                            "unit": "em",
+                            "size": 1.5,
+                            "sizes": []
+                        },
+                        "mf_input_label_margin": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "10",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "mf_input_padding": {
+                            "unit": "px",
+                            "top": "15",
+                            "right": "27",
+                            "bottom": "15",
+                            "left": "27",
+                            "isLinked": false
+                        },
+                        "mf_input_background_background": "classic",
+                        "mf_input_border_border": "solid",
+                        "mf_input_border_hover_border": "solid",
+                        "mf_input_border_focus_border": "solid",
+                        "mf_input_border_radius": {
+                            "unit": "px",
+                            "size": 30,
+                            "sizes": []
+                        },
+                        "_element_width": "inherit",
+                        "__globals__": {
+                            "mf_input_label_color": "globals\/colors?id=9c082af",
+                            "mf_input_label_typography_typography": "globals\/typography?id=94bac04",
+                            "mf_input_background_color": "globals\/colors?id=0962333",
+                            "mf_input_color": "globals\/colors?id=fdf12ae",
+                            "mf_input_color_hover": "globals\/colors?id=fdf12ae",
+                            "mf_input_color_focus": "globals\/colors?id=fdf12ae",
+                            "mf_input_border_color": "globals\/colors?id=50b2a21",
+                            "mf_input_border_hover_color": "globals\/colors?id=secondary",
+                            "mf_input_border_focus_color": "globals\/colors?id=secondary",
+                            "mf_input_placeholder_color": "globals\/colors?id=fdf12ae"
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "mf-text",
+                    "elType": "widget"
+                },
+                {
+                    "id": "6790fc88",
+                    "settings": {
+                        "mf_input_label": "Email",
+                        "mf_input_name": "mf-email",
+                        "mf_input_placeholder": "Email",
+                        "mf_input_validation_warning_message": "This field is required.",
+                        "mf_input_label_typography_typography": "custom",
+                        "mf_input_label_typography_font_family": "Rubik",
+                        "mf_input_label_typography_font_size": {
+                            "unit": "px",
+                            "size": 15,
+                            "sizes": []
+                        },
+                        "mf_input_label_typography_font_weight": "600",
+                        "mf_input_label_typography_line_height": {
+                            "unit": "em",
+                            "size": 1.5,
+                            "sizes": []
+                        },
+                        "mf_input_label_margin": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "10",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "mf_input_padding": {
+                            "unit": "px",
+                            "top": "15",
+                            "right": "27",
+                            "bottom": "15",
+                            "left": "27",
+                            "isLinked": false
+                        },
+                        "mf_input_background_background": "classic",
+                        "mf_input_border_border": "solid",
+                        "mf_input_border_hover_border": "solid",
+                        "mf_input_border_focus_border": "solid",
+                        "mf_input_border_radius": {
+                            "unit": "px",
+                            "size": 30,
+                            "sizes": []
+                        },
+                        "_element_width": "inherit",
+                        "__globals__": {
+                            "mf_input_label_color": "globals\/colors?id=9c082af",
+                            "mf_input_label_typography_typography": "globals\/typography?id=94bac04",
+                            "mf_input_background_color": "globals\/colors?id=0962333",
+                            "mf_input_color": "globals\/colors?id=fdf12ae",
+                            "mf_input_color_hover": "globals\/colors?id=fdf12ae",
+                            "mf_input_color_focus": "globals\/colors?id=fdf12ae",
+                            "mf_input_border_color": "globals\/colors?id=50b2a21",
+                            "mf_input_border_hover_color": "globals\/colors?id=secondary",
+                            "mf_input_border_focus_color": "globals\/colors?id=secondary",
+                            "mf_input_placeholder_color": "globals\/colors?id=fdf12ae"
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "mf-email",
+                    "elType": "widget"
+                },
+                {
+                    "id": "780934b8",
+                    "settings": {
+                        "mf_input_label": "Telephone",
+                        "mf_input_name": "mf-telephone",
+                        "mf_input_placeholder": "Telephone",
+                        "mf_input_validation_warning_message": "This field is required.",
+                        "mf_input_label_typography_typography": "custom",
+                        "mf_input_label_typography_font_family": "Rubik",
+                        "mf_input_label_typography_font_size": {
+                            "unit": "px",
+                            "size": 15,
+                            "sizes": []
+                        },
+                        "mf_input_label_typography_font_weight": "600",
+                        "mf_input_label_typography_line_height": {
+                            "unit": "em",
+                            "size": 1.5,
+                            "sizes": []
+                        },
+                        "mf_input_label_margin": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "10",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "mf_input_padding": {
+                            "unit": "px",
+                            "top": "15",
+                            "right": "27",
+                            "bottom": "15",
+                            "left": "27",
+                            "isLinked": false
+                        },
+                        "mf_input_background_background": "classic",
+                        "mf_input_border_border": "solid",
+                        "mf_input_border_hover_border": "solid",
+                        "mf_input_border_focus_border": "solid",
+                        "mf_input_border_radius": {
+                            "unit": "px",
+                            "size": 30,
+                            "sizes": []
+                        },
+                        "_element_width": "inherit",
+                        "__globals__": {
+                            "mf_input_label_color": "globals\/colors?id=9c082af",
+                            "mf_input_label_typography_typography": "globals\/typography?id=94bac04",
+                            "mf_input_background_color": "globals\/colors?id=0962333",
+                            "mf_input_color": "globals\/colors?id=fdf12ae",
+                            "mf_input_color_hover": "globals\/colors?id=fdf12ae",
+                            "mf_input_color_focus": "globals\/colors?id=fdf12ae",
+                            "mf_input_border_color": "globals\/colors?id=50b2a21",
+                            "mf_input_border_hover_color": "globals\/colors?id=secondary",
+                            "mf_input_border_focus_color": "globals\/colors?id=secondary",
+                            "mf_input_placeholder_color": "globals\/colors?id=fdf12ae"
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "mf-telephone",
+                    "elType": "widget"
+                },
+                {
+                    "id": "5b0f4e32",
+                    "settings": {
+                        "mf_btn_text": "Get Project Offers",
+                        "mf_btn_align": "justify",
+                        "mf_hidden_input": [],
+                        "mf_btn_text_padding": {
+                            "unit": "px",
+                            "top": "18",
+                            "right": "38",
+                            "bottom": "18",
+                            "left": "38",
+                            "isLinked": false
+                        },
+                        "mf_btn_bg_color_background": "classic",
+                        "mf_btn_bg_hover_color_background": "classic",
+                        "mf_btn_border_radius": {
+                            "unit": "px",
+                            "top": "30",
+                            "right": "30",
+                            "bottom": "30",
+                            "left": "30",
+                            "isLinked": true
+                        },
+                        "mf_btn_box_shadow_group_box_shadow_type": "yes",
+                        "mf_btn_box_shadow_group_box_shadow": {
+                            "horizontal": 0,
+                            "vertical": 0,
+                            "blur": 10,
+                            "spread": 0,
+                            "color": "rgba(0, 0, 0, 0)"
+                        },
+                        "_element_width": "inherit",
+                        "__globals__": {
+                            "mf_btn_typography_typography": "globals\/typography?id=accent",
+                            "mf_btn_bg_color_color": "globals\/colors?id=secondary",
+                            "mf_btn_bg_hover_color_color": "globals\/colors?id=primary",
+                            "mf_btn_hover_color": "globals\/colors?id=9c082af",
+                            "mf_btn_text_color": "globals\/colors?id=9c082af",
+                            "mf_btn_bg_color_color_b": "globals\/colors?id=9c764db",
+                            "mf_btn_bg_hover_color_color_b": "globals\/colors?id=secondary"
+                        },
+                        "mf_btn_align_tablet": "justify",
+                        "mf_btn_align_mobile": "justify",
+                        "_element_width_mobile": "inherit",
+                        "_element_custom_width": {
+                            "unit": "px",
+                            "size": 300,
+                            "sizes": []
+                        },
+                        "mf_btn_bg_color_color_stop": {
+                            "unit": "%",
+                            "size": 30,
+                            "sizes": []
+                        },
+                        "mf_btn_bg_color_gradient_angle": {
+                            "unit": "deg",
+                            "size": 90,
+                            "sizes": []
+                        },
+                        "mf_btn_bg_hover_color_color_b_stop": {
+                            "unit": "%",
+                            "size": 70,
+                            "sizes": []
+                        },
+                        "mf_btn_bg_hover_color_gradient_angle": {
+                            "unit": "deg",
+                            "size": 90,
+                            "sizes": []
+                        }
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "mf-button",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        }
+    ]
+}
